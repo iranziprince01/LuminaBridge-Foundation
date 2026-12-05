@@ -41,9 +41,9 @@ export const siteConfig = {
   ogImageWidth: 1200,
   ogImageHeight: 630,
   email: "info@luminabridgefoundation.org",
-  phone: "+1 (780) 292-5470",
+  phone: "+1 (825) 772-0733",
   phoneLabel: "Office phone",
-  phoneHref: "tel:+17802925470",
+  phoneHref: "tel:+18257720733",
   volunteerEmail: "info@luminabridgefoundation.org",
   partnershipEmail: "info@luminabridgefoundation.org",
   address: {

@@ -18,7 +18,7 @@ export const donateFaq: FaqItem[] = [
   {
     question: "How can I contact the Foundation about giving?",
     answer:
-      "For donation questions, email info@luminabridgefoundation.org or call +1 (780) 292-5470. Our Edmonton office is open Monday to Friday, 9:00 AM to 5:00 PM Mountain Time.",
+      "For donation questions, email info@luminabridgefoundation.org or call +1 (825) 772-0733. Our Edmonton office is open Monday to Friday, 9:00 AM to 5:00 PM Mountain Time.",
   },
 ];
 
